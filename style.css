@@ -1,0 +1,212 @@
+
+/* --------------------- 
+        Site Styles
+   --------------------- */
+
+body.home-page {
+    background-color: #000000;
+
+    margin: 0;
+    overflow-x: hidden;
+}
+
+nav.fixed {
+    position: fixed;
+    width: 100vw;
+    z-index: 1000;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding-left: 50px;
+    overflow: hidden;
+    background-color: rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    font-family: 'Winky Sans', sans-serif;
+    font-size: 24px;
+}
+
+nav li {
+    float: left;
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: #333333;
+}
+
+.header-container {
+    margin: 0 auto;
+    font-family: "Jersey 10", sans-serif;
+    font-size: 80px;
+    color: white;
+    background-image: url("https://codehs.com/uploads/b846a0bf3b337bc69a0cf50b27562788");
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.home-container {
+    margin: 0 auto;
+    padding: 120px 32px 120px;
+    font-family: 'Winky Sans', sans-serif;
+    color: white;
+    background-color: #000000;
+    background-image: url("https://codehs.com/uploads/a72caaf62c00411d5e1bfb77d7cb5f92");
+    background-size: 100%;
+}
+
+.styled-box {
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 20px 40px 20px;
+    margin: 0 auto;
+    width: 70%;
+    min-height: 200px;
+    border: 2px solid white;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+}
+
+h2.styled {
+    font-size: 36px;
+}
+
+.entity {
+    border: 3px solid #FFFFFF;
+    border-radius: 50%;
+    padding: 10px;
+}
+
+.footer-container {
+    margin: 0 auto;
+    font-family: 'Winky Sans', sans-serif;
+    font-size: 24px;
+    color: white;
+    text-align: center;
+    background-color: #000000;
+}
+
+body.story-page {
+    background-color: #000000;
+
+    margin: 0;
+    overflow-x: hidden;
+}
+
+.story-container {
+    margin: 0 auto;
+    padding: 120px 32px 120px;
+    font-family: 'Winky Sans', sans-serif;
+    color: white;
+    background-color: #000000;
+    background-image: url("https://codehs.com/uploads/a72caaf62c00411d5e1bfb77d7cb5f92");
+    background-size: 100%;
+}
+
+.story-img {
+    width: 500px;
+    flex-shrink: 0;
+    margin-top: 12px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.35);
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.story-img:hover {
+    transform: scale(1.08);
+}
+
+.char-container {
+    margin: 0 auto;
+    padding: 120px 32px 120px;
+    font-family: 'Winky Sans', sans-serif;
+    color: white;
+    text-align: center;
+    background-color: #000000;
+    background-image: url("https://codehs.com/uploads/a72caaf62c00411d5e1bfb77d7cb5f92");
+    background-size: 100%;
+}
+
+.character-grid {
+    margin: 0 auto;
+    
+}
+
+.character-grid td {
+    width: 200px;
+    height: 200px;
+    padding: 15px;
+}
+
+.character-grid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.character-grid img:hover {
+    transform: scale(1.08);
+}
+
+.contact-container {
+    margin: 0 auto;
+    padding: 120px 32px 120px;
+    font-family: 'Winky Sans', sans-serif;
+    color: white;
+    background-color: #000000;
+    background-image: url("https://codehs.com/uploads/a72caaf62c00411d5e1bfb77d7cb5f92");
+    background-size: 100%;
+}
+
+.note {
+    font-size: 12px;
+    color: #aaaaaa;
+}
+
+.float-left {
+    float: left;
+    margin-right: 20px;
+}
+
+.float-right {
+    float: right;
+    margin-left: 20px;
+}
+
+.divider {
+    background-color: #FFFFFF;
+    height: 15px;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.75);
+}
+
+.spacer {
+    height: 120px;
+}
+
+#center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#text-center {
+    text-align: center;
+    align-items: center;
+}

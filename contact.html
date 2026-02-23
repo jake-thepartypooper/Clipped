@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+
+<html lang="en-us">
+    <head>
+        <meta http-equiv="content-type" content="text/html; charset=utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Jersey+10&display=swap" rel="stylesheet">
+        <title>Clipped || Contact Us</title>
+    </head>
+    
+    <body class="home-page">
+        <header>
+            <nav class="fixed">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="story.html">Story</a></li>
+                    <li><a href="characters.html">Characters</a></li>
+                    <li><a href="contact.html"><strong>Contact Us</strong></a></li>
+                </ul>
+            </nav>
+            <div class="header-container" id="center">
+                <h1>Contact Us</h1>
+            </div>
+            <div class="divider"></div>
+        </header>
+        <main class="contact-container">
+            <section class="styled-box">
+                <h2>Feedback Form</h2>
+                <form id="contactForm">
+                
+                    <label for="name">Name:</label><br>
+                    <input type="text" id="name" required><br><br>
+                
+                    <label>Reason for Contact:</label><br>
+                    <input type="radio" name="reason" value="Question" required> Question<br>
+                    <input type="radio" name="reason" value="Suggestion"> Suggestion<br>
+                    <input type="radio" name="reason" value="Other"> Other<br><br>
+                
+                    <label>What are you contacting about?</label><br>
+                    <input type="checkbox" value="Character Info"> Character Info<br>
+                    <input type="checkbox" value="Plot"> Plot<br>
+                    <input type="checkbox" value="Comics, Animation, Art"> Comics, Animation, Art<br><br>
+                
+                    <label for="favorite">Favorite Character:</label><br>
+                    <select id="favorite">
+                        <option value="">--Select One--</option>
+                        <option>Sad</option>
+                        <option>Happy</option>
+                        <option>Sarah</option>
+                        <option>The Entity</option>
+                        <option>Apollo</option>
+                        <option>Misty</option>
+                        <option>Cheddar</option>
+                        <option>Jack</option>
+                        <option>Licorice</option>
+                        <option>Jake</option>
+                        <option>Sour</option>
+                        <option>Gamemaster</option>
+                    </select><br><br>
+                
+                    <label for="message">Your Message:</label><br>
+                    <textarea id="message" rows="4" cols="40" required></textarea><br><br>
+                
+                    <button type="button" onclick="clearForm()">Clear Form</button>
+                
+                    <input type="submit" value="Submit">
+                
+                </form>
+                
+                <p id="confirmation"></p>
+
+            </section>
+        </main>
+        <div class="divider"></div>
+        <footer class="footer-container">
+            <p>&copy; Dukes 2026</p>
+            <p>Last updated: 2/14/2026</p>
+        </footer>
+        <script src="script.js" defer></script>
+    </body>
+</html>
